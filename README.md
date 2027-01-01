@@ -72,11 +72,12 @@ More limits:
 
 ## Run it
 
-Python 3.13 on Linux x86-64. The engines are installed without their GPU dependencies.
+Python 3.13 on Linux x86-64. The engines are installed without their GPU dependencies, and the
+extra index gives the much smaller CPU build of PyTorch.
 
 ```bash
 pip install --no-deps -r engines.txt
-pip install -r requirements.txt
+pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
 pip install --no-deps -e .
 
 pytest                          # about 20 seconds
