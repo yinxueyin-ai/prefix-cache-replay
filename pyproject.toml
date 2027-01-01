@@ -1,0 +1,25 @@
+[project]
+name = "prefix-cache-replay"
+version = "0.1.0"
+description = "Replay LLM request traces through the real prefix caches of SGLang and vLLM, without a GPU"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["prefix_replay"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+filterwarnings = ["ignore::UserWarning"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E731", "B905"]
